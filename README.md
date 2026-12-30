@@ -1,6 +1,6 @@
 # Evernight Downloads
 
-Windows installer for Evernight. The source code is not public.
+Installers of Evernight for Windows and macOS (Apple silicon). The source code is not public.
 
 Download: https://github.com/Panther114/evernight-downloads/releases/latest
 
